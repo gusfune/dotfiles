@@ -30,6 +30,7 @@ brew "duti"                         # Set default apps for file types / URL sche
 brew "gemini-cli"                   # Google Gemini CLI
 brew "gh"                           # GitHub CLI
 brew "git-filter-repo"              # Rewrite git history
+brew "gitleaks"                     # Scan git repos for secrets
 brew "gnupg"                        # GPG
 brew "go"                           # Go toolchain
 brew "hashicorp/tap/hcp"            # HashiCorp Cloud Platform CLI
@@ -90,6 +91,7 @@ cask "claude"                       # Claude desktop
 cask "claude-code"                  # Claude Code desktop app
 cask "codex"                        # Codex desktop
 cask "codex-app"                    # Codex desktop app
+cask "comfy"                        # ComfyUI desktop (node-based image generation)
 cask "docker-desktop"               # Docker
 cask "docker/tap/sbx"               # `sbx` — Docker Sandboxes for AI agents
 cask "figma"                        # Design
@@ -114,6 +116,7 @@ cask "kaleidoscope"                 # Diff tool; wired up in gitconfig.local.mac
 cask "linear"                       # Linear desktop
 cask "little-snitch"                # Network firewall
 cask "ngrok"                        # Tunnels (overlaps with tailscale + cloudflared?)
+cask "nextdns-app"                  # NextDNS client
 cask "notion"                       # Notion
 cask "notion-calendar"              # Cron/Notion calendar
 cask "numi"                         # Calculator
