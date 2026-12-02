@@ -142,17 +142,6 @@ clean_git() {
   done
 }
 
-# Attach to a named tmux session on a host, or create it: rs mini.local api.
-# mosh keeps it alive across roaming; tmux keeps it alive after disconnects.
-rs() {
-  local host="${1:-mini.local}" name="${2:-main}"
-  if command -v mosh >/dev/null; then
-    mosh "$host" -- tmux new -A -s "$name"
-  else
-    ssh -t "$host" tmux new -A -s "$name"
-  fi
-}
-
 # user@host + timestamp overlay (prepend to whatever theme set). The host is
 # what tells an SSH session apart from a local one at a glance.
 PROMPT='%{$fg[cyan]%}%n@%m %{$fg[yellow]%}[%D{%f/%m/%y} %D{%L:%M:%S}] '$PROMPT

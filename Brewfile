@@ -46,7 +46,7 @@ brew "mas"                          # Mac App Store CLI
 brew "midnight-commander"           # `mc` — TUI file manager
 brew "mise"                         # Tool version manager; shims on PATH via .zshenv
 brew "mole"                         # Disk cleanup tool
-brew "mosh"                         # Roaming SSH; `rs` in zshrc
+brew "mosh"                         # Roaming SSH that survives sleep and network changes
 brew "neonctl"                      # Neon Postgres CLI
 brew "neovim"                       # `nvim` — the EDITOR fallback in zshenv
 brew "ninja"                        # Small build system for gyp or CMake
