@@ -46,6 +46,7 @@ brew "mas"                          # Mac App Store CLI
 brew "midnight-commander"           # `mc` — TUI file manager
 brew "mise"                         # Tool version manager; shims on PATH via .zshenv
 brew "mole"                         # Disk cleanup tool
+brew "mosh"                         # Roaming SSH; `rs` in zshrc
 brew "neonctl"                      # Neon Postgres CLI
 brew "neovim"                       # `nvim` — the EDITOR fallback in zshenv
 brew "ninja"                        # Small build system for gyp or CMake
@@ -61,6 +62,7 @@ brew "scons"                        # Python-based build tool
 brew "stripe-cli"                   # Stripe CLI
 brew "swiftlint"                    # Swift linter (iOS / macOS native)
 brew "thefuck"                      # Command corrector; sourced in zshrc
+brew "tmux"                         # Named sessions that survive disconnects
 brew "tree"                         # Directory tree view
 brew "typescript-language-server"   # TypeScript LSP server
 brew "uv"                           # Fast Python package manager
