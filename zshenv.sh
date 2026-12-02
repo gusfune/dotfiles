@@ -32,6 +32,10 @@ export CLAUDE_CODE_SUBAGENT_MODEL=sonnet
 path_prepend() { [ -d "$1" ] || return; PATH=":${PATH//:$1:/:}"; PATH="$1:${PATH#:}"; }
 path_append()  { [ -d "$1" ] || return; PATH=":${PATH//:$1:/:}"; PATH="${PATH#:}:$1"; }
 
+# `ssh host cmd` (mosh-server, rsync) runs no .zprofile, so brew shellenv never
+# fires. Appended so .zprofile's prepend still wins in login shells.
+path_append /opt/homebrew/bin
+
 # Omarchy environment. Exports OMARCHY_PATH — which 70-odd omarchy-* commands
 # read — and appends the mise shims to PATH.
 #
