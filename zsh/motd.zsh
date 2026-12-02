@@ -1,7 +1,9 @@
 # Login MOTD: a rubber duck, drawn in the filled-silhouette style of
 # https://ascii.rest/apple/ (solid 8s, edge glyphs on the outline), plus a few
-# facts about the box you just landed on. Sourced from zshrc.sh for login
-# shells only, so subshells and `zsh -c` stay quiet. Quack responsibly.
+# facts about the box you just landed on. The full duck shows on the first
+# login of the day; later logins get a one-line summary. Sourced from zshrc.sh
+# for login shells only, so subshells and `zsh -c` stay quiet. Quack
+# responsibly.
 
 _motd_duck() {
   emulate -L zsh
@@ -56,6 +58,17 @@ DUCK
     ""
     "${y}🦆 ${tips[RANDOM % $#tips + 1]}${r}"
   )
+
+  # Full duck once a day; every later login gets one line. The stamp is
+  # machine state, so it lives in XDG_STATE_HOME, not in the repo.
+  zmodload -F zsh/datetime b:strftime
+  local today stamp="${XDG_STATE_HOME:-$HOME/.local/state}/motd-day"
+  strftime -s today '%F' $EPOCHSECONDS
+  if [[ -r $stamp && "$(<$stamp)" == $today ]]; then
+    print -r -- "${y}🦆${r} ${c}${USER}@${HOST%%.*}${r} ${d}·${r} up ${up## } ${d}·${r} ${via}"
+    return
+  fi
+  mkdir -p "${stamp:h}" && print -r -- "$today" >| "$stamp"
 
   local i line
   print
