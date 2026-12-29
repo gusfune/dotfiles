@@ -142,5 +142,11 @@ clean_git() {
   done
 }
 
-# Timestamp prompt overlay (prepend to whatever theme set).
-PROMPT='%{$fg[yellow]%}[%D{%f/%m/%y} %D{%L:%M:%S}] '$PROMPT
+# user@host + timestamp overlay (prepend to whatever theme set). The host is
+# what tells an SSH session apart from a local one at a glance.
+PROMPT='%{$fg[cyan]%}%n@%m %{$fg[yellow]%}[%D{%f/%m/%y} %D{%L:%M:%S}] '$PROMPT
+
+# Rubber-duck MOTD on login. Login shells only (SSH, new terminal tabs), and
+# only on a real TTY so `zsh -lic` from scripts and agents stays quiet.
+[[ -o login && -t 1 ]] && [ -f "$HOME/.dotfiles/zsh/motd.zsh" ] && \
+  source "$HOME/.dotfiles/zsh/motd.zsh"
