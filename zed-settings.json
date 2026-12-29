@@ -59,5 +59,13 @@
     "mode": "system",
     "light": "Ayu Light",
     "dark": "Dracula Solid"
+  },
+  "context_servers": {
+    "solidcraft": {
+      "args": [
+        "mcp"
+      ],
+      "command": "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli"
+    }
   }
 }
