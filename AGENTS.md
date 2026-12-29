@@ -126,7 +126,7 @@ panel after it. Keep that order. After a mod edit:
 
 ```bash
 claude plugin validate . && claude plugin test .
-npx -y -p typescript@5.9.3 tsc -p tsconfig.json
+npx -y -p typescript@7.1.2 tsc -p tsconfig.json
 ```
 
 The sandbox has no mods. Change a status row in `stage-line/hooks/status.ts`
@@ -187,8 +187,8 @@ mise install
 - Shims are prepended on macOS and appended on Omarchy (guarded by
   `[ -z "$OMARCHY_PATH" ]`). Do not add `mise activate zsh`: its per-prompt
   hook puts a real `claude` ahead of the wrapper.
-- `claude` is `os = ["linux"]`; `bin/claude` resolves it there. `ruby` stays
-  pinned to avoid long compiles. Never run `mise self-update`.
+- `claude` is `os = ["linux"]`; `bin/claude` resolves it there. `ruby` follows
+  3.x; run `gem install cocoapods` after it upgrades. Never run `mise self-update`.
 
 ## Kimi Code
 

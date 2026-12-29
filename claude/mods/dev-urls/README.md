@@ -45,5 +45,5 @@ cmd-click opens it.
 cd ~/Developer/dotfiles/claude/mods/dev-urls
 claude plugin validate .
 claude plugin test .
-npx -y -p typescript@5.9.3 tsc -p tsconfig.json   # needs the generated types
+npx -y -p typescript@7.1.2 tsc -p tsconfig.json   # needs the generated types
 ```
