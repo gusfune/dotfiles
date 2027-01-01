@@ -146,7 +146,9 @@ clean_git() {
 # what tells an SSH session apart from a local one at a glance.
 PROMPT='%{$fg[cyan]%}%n@%m %{$fg[yellow]%}[%D{%f/%m/%y} %D{%L:%M:%S}] '$PROMPT
 
-# Rubber-duck MOTD on login. Login shells only (SSH, new terminal tabs), and
-# only on a real TTY so `zsh -lic` from scripts and agents stays quiet.
-[[ -o login && -t 1 ]] && [ -f "$HOME/.dotfiles/zsh/motd.zsh" ] && \
+# Rubber-duck MOTD on login, only on the Mac mini. Login shells on a real TTY
+# only, so `zsh -lic` from scripts and agents stays quiet.
+if [[ -o login && -t 1 && -f "$HOME/.dotfiles/zsh/motd.zsh" ]] && \
+  ioreg -rn product -d1 -k product-name 2>/dev/null | grep -q "Mac mini"; then
   source "$HOME/.dotfiles/zsh/motd.zsh"
+fi

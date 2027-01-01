@@ -103,5 +103,5 @@ The rules are heuristics. `/stage` prints the current stage. `/stage build`,
 ```bash
 claude plugin validate .
 claude plugin test .
-npx -y -p typescript@5.9.3 tsc -p tsconfig.json
+npx -y -p typescript@7.1.2 tsc -p tsconfig.json
 ```
