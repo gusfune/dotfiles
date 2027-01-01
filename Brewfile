@@ -8,10 +8,12 @@ tap "buo/cask-upgrade"              # `brew cu` — useful
 tap "cloudflare/cloudflare"         # → cloudflared
 tap "controlplane-com/cpln"         # → cpln
 tap "docker/tap"                    # → sbx
+tap "gusfune/tap"                   # Own tap
 tap "hashicorp/tap"                 # → hcp
 tap "hookdeck/hookdeck"             # → hookdeck
 tap "libsql/sqld"                   # → sqld, turso
 tap "mongodb/brew"                  # → mongosh, mongodb tools
+tap "openai/tools"                  # → tart
 tap "oven-sh/bun"                   # → bun
 tap "peonping/tap"                  # → peon-ping
 tap "pulumi/tap"                    # → esc, pulumi
@@ -72,22 +74,25 @@ brew "xcodegen"                     # Xcode project generator (iOS / macOS nativ
 brew "zsh"                          # Latest zsh (ahead of macOS stock)
 brew "zsh-syntax-highlighting"      # Fish-like syntax highlighting; styled by zsh/dracula-highlight.zsh
 brew "anomalyco/tap/opencode"       # OpenCode — open-source coding agent
+brew "openai/tools/tart"            # macOS and Linux VMs on Apple silicon
 brew "oven-sh/bun/bun"              # Bun runtime (primary)
 brew "peonping/tap/peon-ping"       # Claude Code peon-ping hook
 brew "pulumi/tap/esc"               # Pulumi ESC
 brew "pulumi/tap/pulumi"            # Pulumi CLI
 brew "supabase/tap/supabase"        # Supabase CLI
 
+# ----- Cargo -----
+cargo "cargo-deny"                  # Lint Rust dependencies: licenses, advisories
+
 # ----- GUI apps (casks) -----
 cask "1password"                    # Password manager
 cask "1password-cli"                # `op` CLI
-cask "actual"                       # Local-first budgeting app
 cask "antigravity-cli"              # Antigravity CLI
 cask "arduino-ide"                  # Arduino IDE
-cask "autodesk-fusion"              # Fusion 360 — CAD
 cask "beekeeper-studio"             # SQL GUI
 cask "blender"                      # 3D modelling
 cask "brave-browser"                # Browser
+cask "brave-origin"                 # Brave Origin browser
 cask "chatgpt"                      # ChatGPT desktop
 cask "claude"                       # Claude desktop
 cask "claude-code"                  # Claude Code desktop app
@@ -105,13 +110,11 @@ cask "font-montserrat"              # Font
 cask "font-roboto"                  # Font
 cask "font-source-code-pro"         # Font
 cask "font-ubuntu"                  # Font
-cask "freecad"                      # Parametric CAD
 cask "gcloud-cli"                   # Google Cloud CLI
 cask "ghostty"                      # Terminal emulator
 cask "github"                       # GitHub Desktop (redundant with gh CLI + GitLens?)
 cask "godot"                        # 2D and 3D game engine
 cask "google-chrome"                # Chrome
-cask "granola"                      # Meeting notes
 cask "imageoptim"                   # Image compression
 cask "insta360-studio"              # Insta360 webcam driver
 cask "kaleidoscope"                 # Diff tool; wired up in gitconfig.local.macos
@@ -121,14 +124,17 @@ cask "ngrok"                        # Tunnels (overlaps with tailscale + cloudfl
 cask "nextdns-app"                  # NextDNS client
 cask "notion"                       # Notion
 cask "notion-calendar"              # Cron/Notion calendar
+cask "notunes"                      # Stops Apple Music from launching
 cask "numi"                         # Calculator
 cask "obs"                          # Screen recording / streaming
 cask "obsidian"                     # Notes
+cask "paper-design"                 # Interface design and prototypes
 cask "postman"                      # API client
 cask "raycast"                      # Launcher
 cask "redis-insight"                # Redis GUI
 cask "sf-symbols"                   # Apple system icon reference
 cask "slack"                        # Slack
+cask "solidcraft"                   # Parametric CAD
 cask "spotify"                      # Music
 cask "steam"                        # Games
 cask "tailscale-app"                # VPN mesh
@@ -137,7 +143,6 @@ cask "thonny"                       # MicroPython IDE (Pico / embedded)
 cask "tower"                        # Git GUI
 cask "transmission"                 # BitTorrent client
 cask "transmit"                     # FTP/S3 GUI (overlaps with cyberduck)
-cask "tunnelbear"                   # Commercial VPN
 cask "visual-studio-code"           # VSCode
 cask "vlc"                          # Media player
 cask "whatsapp"                     # Messaging
